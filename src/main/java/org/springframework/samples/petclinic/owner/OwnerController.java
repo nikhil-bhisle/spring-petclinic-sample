@@ -67,7 +67,7 @@ class OwnerController {
 		return ownerId == null ? new Owner()
 				: this.owners.findById(ownerId)
 					.orElseThrow(() -> new IllegalArgumentException("Owner not found with id: " + ownerId
-							+ ". Please ensure the ID is correct " + "and the owner exists in the database."));
+							+ ". Please ensure the ID is correct " + "and the owner exists in the database added."));
 	}
 
 	@GetMapping("/owners/new")
